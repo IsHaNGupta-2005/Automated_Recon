@@ -1,0 +1,22 @@
+# --- Credentials & Sessions ---
+.env
+.env.example
+
+# Telethon session files contain your active login tokens
+*.session
+*.session-journal
+
+# --- Project Data ---
+reports/
+
+# --- Python Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+ENV/
+.venv/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db

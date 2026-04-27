@@ -1,0 +1,11 @@
+telethon==1.36.0
+colorama==0.4.6
+python-dotenv==1.0.1
+dnspython==2.6.1
+python-whois==0.9.5
+requests==2.32.3
+aiohttp==3.9.5
+beautifulsoup4==4.12.3
+Pillow>=10.4.0
+pypdf==4.2.0
+subdominator==2.1.1 
